@@ -73,6 +73,7 @@ class Meshtastic : public Component
   void set_node_db_size(uint32_t size) { this->nodedb_.set_max_nodes(size); }
   void set_request_unknown_node_info(bool enable) { this->request_unknown_node_info_ = enable; }
   void set_persist_node_db(bool enable) { this->persist_node_db_ = enable; }
+  const NodeDb &get_nodedb() const { return this->nodedb_; }
 #ifdef USE_MESHTASTIC_NODEDB_EXT_FLASH
   void set_node_db_external_flash(uint32_t offset, uint32_t size) { this->nodedb_ext_.configure(offset, size); }
 #endif
